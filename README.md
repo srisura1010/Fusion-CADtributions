@@ -4,7 +4,13 @@ An Autodesk Fusion add-in that turns your save history into a GitHub style contr
 
 Think of it like a commit graph, but for CAD work.
 
-Currently getting published in the Fusion App Store for download. Feel free to raise an issue on this repository for feature requests/bug reporting/questions.
+Currently published in the Fusion App Store for download. Access all products at Sri Tech Lab on Autodesk: https://marketplace.autodesk.com/publisher-profile?id=YKE2QDYKNKFTC9U2
+
+Windows Download: https://marketplace.autodesk.com/apps/633d9db2-3f65-4973-afcf-e04f231d435c?priceId=dba59532-f766-4f8f-af3a-639d9bce0d74
+
+Mac Download: https://marketplace.autodesk.com/apps/fcaf96ee-7c99-4b52-b3fc-2d2c64003000?priceId=79cb9133-6eba-4146-8ef2-bb021c3fe4be
+
+Feel free to raise an issue on this repository for feature requests/bug reporting/questions.
 
 ## Features
 
