@@ -61,4 +61,4 @@ MIT. See [LICENSE](LICENSE) for details.
 
 ## Author
 
-Srivatsav Sura, STL Sri Tech Lab @ Autodesk App Store
+Srivatsav Sura, STL Sri Tech Lab @ Autodesk App Store (Check out CADLighten coming soon)
