@@ -1,6 +1,6 @@
 # Privacy Policy
 
-**Last updated: December 2026**
+**Last updated: January 2027**
 
 CADtributions is an Autodesk Fusion add-in that tracks your save history and displays it as a contribution graph. This document explains what data the add-in handles.
 
